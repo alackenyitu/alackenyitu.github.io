@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>当透子和系统gin绑定_同人剧情解析_角色联动设定</title>
+<meta name="description" content="当透子和系统gin绑定：解读柯南与灰原哀的故事线中，降谷零与黑衣组织GIN被系统强制绑定的同人设定、剧情节点与名场面评析。">
+<meta name="keywords" content="当透子和系统gin绑定,降谷零,琴酒,同人设定,角色联动">
+<meta name="author" content="当透子和系统gin绑定">
+<meta property="og:title" content="当透子和系统gin绑定_同人剧情解析_角色联动设定">
+<meta property="og:description" content="被系统绑定在一起的降谷零与琴酒，会走向什么样的结局？专题网站持续整理剧情、梗图与设定解读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-deep:#134950;
+  --brand-soft:#e3f1f2;
+  --accent:#c9603f;
+  --accent-soft:#fbe9e2;
+  --ink:#1b2430;
+  --ink-soft:#4a5a6a;
+  --line:#d7e1e6;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,73,80,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f3b44 0%,#1f6f78 55%,#2f8f83 100%);
+  color:#eaf7f8;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(201,96,63,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4rem 0 4.4rem;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.34);
+  padding:.24rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.3;margin:.9rem 0 1rem;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd7c6}
+.hero p{margin:0 0 1.6rem;color:#d6ecee;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:0;transition:.22s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b04f31;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px}
+.hero-card figcaption{font-size:.82rem;color:#cfe7e9;padding-top:.6rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:64ch}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep);
+}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.kicker{
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.3rem;
+}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand-deep)}
+.card-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.1rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#a8421f;margin-right:.35rem;margin-bottom:.3rem;
+}
+.tag.t2{background:var(--brand-soft);color:var(--brand-deep)}
+.meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  font-size:.82rem;color:#77899a;padding-top:.6rem;border-top:1px dashed var(--line);
+  flex-wrap:wrap;
+}
+.like{
+  margin-left:auto;background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.2rem .65rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fav{background:none;border:1px solid var(--line);border-radius:999px;padding:.2rem .65rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft)}
+.fav.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* article band */
+.band{background:#fff;border-block:1px solid var(--line)}
+.article-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:2.4rem}
+.article-grid h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-deep);margin-top:0}
+.article-grid h3{font-size:1.08rem;color:var(--brand);margin:1.7rem 0 .4rem}
+.article-grid p{margin:0 0 1rem;color:#374656}
+blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--accent);
+  background:var(--accent-soft);border-radius:0 12px 12px 0;color:#7c3413;font-size:.95rem;
+}
+.aside-box{
+  background:var(--brand-soft);border-radius:var(--radius);padding:1.3rem;
+  position:sticky;top:5.4rem;
+}
+.aside-box h3{margin-top:0;color:var(--brand-deep);font-size:1.05rem}
+.aside-box ul{padding-left:1.1rem;margin:.6rem 0 0;font-size:.9rem;color:#33465a}
+.aside-box li{margin-bottom:.5rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .95rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{
+  margin-left:auto;display:flex;gap:.4rem;
+}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;min-width:11rem;font-family:inherit;color:var(--ink);
+  background:#fff;
+}
+.search input:focus-visible{outline:2px solid var(--brand);border-color:var(--brand)}
+.search button{
+  border:0;border-radius:999px;background:var(--brand-deep);color:#fff;
+  padding:.45rem 1rem;font-size:.88rem;cursor:pointer;
+}
+.search button:hover{background:var(--brand)}
+.empty{color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.step .num{
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:820px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);
+  list-style:none;position:relative;padding-right:2.6rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--accent);font-size:1.2rem;font-weight:700;
+}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{background:var(--brand-soft)}
+.faq .ans{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* comments */
+.comments{display:grid;gap:1rem;margin-top:1.2rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;
+}
+.comment header{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.95rem;color:var(--brand-deep)}
+.avatar{width:2rem;height:2rem;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;font-size:.8rem;color:var(--brand-deep)}
+.comment p{margin:.5rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+.comment .cbtns{margin-top:.7rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:none;border-radius:999px;
+  padding:.2rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);
+}
+.mini:hover{border-color:var(--accent);color:var(--accent)}
+.mini.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#c9e4e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site p{font-size:.88rem;color:#a8ccd0;margin:0 0 .6rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.88rem}
+footer.site a{color:#c9e4e6}
+footer.site a:hover{color:#ffd7c6}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#8fb5b9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;z-index:99;transition:transform .35s ease;box-shadow:var(--shadow);
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .aside-box{position:static}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:block}
+  nav.main{
+    display:none;width:100%;order:3;padding-bottom:.6rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .bar{flex-wrap:wrap}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search{margin-left:0;width:100%}
+  .search input{flex:1;min-width:0}
+  footer.site .foot-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.7rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">当透子和系统<span>gin绑定</span></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">设定缘起</a></li>
+        <li><a href="#scene">名场面</a></li>
+        <li><a href="#story">剧情长文</a></li>
+        <li><a href="#works">同人选集</a></li>
+        <li><a href="#topics">话题标签</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">同人设定专题 · 持续更新</span>
+      <h1>当透子和系统<em>gin绑定</em>，两条故事线被迫走在了一起</h1>
+      <p>一个在咖啡与甜点之间藏起身份，一个在雪茄与冷雨里独来独往。被一套莫名其妙的系统捆住之后，降谷零与琴酒的每一次相遇都变成了一道必须两人一起解的谜题。这里有剧情解读、名场面复盘、话题标签与创作者手记。</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#scene">先看名场面</a>
+        <a class="btn btn-ghost" href="#works">进入同人选集</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色下的城市灯火，象征当透子和系统gin绑定后被迫同行的两个角色" loading="lazy">
+      <figcaption>夜色与探照灯：绑定设定里最常见的舞台。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Origin</div>
+      <h2>“当透子和系统gin绑定”是怎么火起来的</h2>
+      <p>这个设定的核心并不复杂：把降谷零和琴酒放进同一个系统规则里，让两个本该只有敌对关系的角色，不得不共享时间、共享任务、共享结局。规则越苛刻，故事张力就越大。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=700&q=70" alt="雪夜街景，对应当透子和系统gin绑定设定中琴酒常出现的冷色调场景" loading="lazy"></div>
+        <div class="card-body">
+          <h3>规则先行的设定骨架</h3>
+          <p>多数作品会先立三条硬规则：不能互相伤害、距离超过一定范围即触发惩罚、任务失败两人共同承担后果。规则一立，所有对白都自动带上拉扯感。</p>
+          <div class="meta"><span class="tag">设定</span><span class="tag t2">规则</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="咖啡与甜点，代表当透子和系统gin绑定里降谷零的日常一面" loading="lazy"></div>
+        <div class="card-body">
+          <h3>身份反差撑起日常线</h3>
+          <p>白天的咖啡店、夜晚的街区追逐，厨房里的甜点与枪口上的战术。两种生活节奏被系统强行并轨，平静的段落反而更抓人。</p>
+          <div class="meta"><span class="tag">日常</span><span class="tag t2">反差</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="手写笔记与地图，对应当透子和系统gin绑定剧情中被反复解开的谜题" loading="lazy"></div>
+        <div class="card-body">
+          <h3>双线并行的推理结构</h3>
+          <p>系统给出任务，两人各自用最擅长的方式推进：一个擅长观察与布局，一个擅长打破规则。两种解法互相拆台，也互相补位。</p>
+          <div class="meta"><span class="tag">推理</span><span class="tag t2">结构</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="scene">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Highlights</div>
+      <h2>名场面复盘：系统弹出提示的那一刻</h2>
+      <p>以下六段是被反复讨论的经典节点。每一段都对应一种情绪拐点，从对峙到试探，从试探到不得不配合。</p>
+    </div>
+
+    <div class="toolbar" id="toolbar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="tension">对峙张力</button>
+      <button class="chip" data-filter="daily">日常反差</button>
+      <button class="chip" data-filter="task">系统任务</button>
+      <div class="search">
+        <input type="search" id="searchInput" placeholder="搜索场面或关键词…" aria-label="搜索名场面">
+        <button id="searchBtn">搜索</button>
+      </div>
+    </div>
+
+    <div class="grid g3" id="sceneGrid">
+      <article class="card" data-cat="tension" data-words="雨夜 天台 对峙 系统提示 第一次绑定">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="雨夜天台，当透子和系统gin绑定开局对峙场面" loading="lazy"></div>
+        <div class="card-body">
+          <h3>雨夜天台：第一次弹出提示</h3>
+          <p>系统在两人正面对峙时突然亮起，原本即将发生的冲突被一句“绑定成功”打断。冷雨里两个人第一次同时沉默。</p>
+          <div class="meta"><span class="tag">对峙张力</span>
+            <button class="like" type="button" aria-label="点赞这篇场面">♡ 128</button>
+            <button class="fav" type="button" aria-label="收藏这篇场面">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="daily" data-words="咖啡店 甜点 早餐 日常 距离限制">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="清晨咖啡店吧台，当透子和系统gin绑定日常反差片段" loading="lazy"></div>
+        <div class="card-body">
+          <h3>咖啡吧台：距离不能超过十米</h3>
+          <p>系统限定十米距离，于是琴酒被迫站在吧台边，看着一杯咖啡被端上桌。他不动，也不喝，只是盯着时钟。</p>
+          <div class="meta"><span class="tag">日常反差</span>
+            <button class="like" type="button" aria-label="点赞这篇场面">♡ 96</button>
+            <button class="fav" type="button" aria-label="收藏这篇场面">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="task" data-words="系统任务 七十二小时 共同行动 惩罚 倒计时">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="城市夜空与倒计时感，当透子和系统gin绑定的任务线场景" loading="lazy"></div>
+        <div class="card-body">
+          <h3>七十二小时：共同完成一项任务</h3>
+          <p>系统给出的期限只有七十二小时，任务描述模糊，惩罚条款清晰。两人不得不在同一辆车上写下各自的方案。</p>
+          <div class="meta"><span class="tag">系统任务</span>
+            <button class="like" type="button" aria-label="点赞这篇场面">♡ 173</button>
+            <button class="fav" type="button" aria-label="收藏这篇场面">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="tension" data-words="列车 隧道 试探 沉默 敌对">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1425421595641-9a8f4e5a8f5f?auto=format&fit=crop&w=700&q=70" alt="夜间行驶的列车，当透子和系统gin绑定中的封闭空间对峙" loading="lazy"></div>
+        <div class="card-body">
+          <h3>末班列车：谁先开口谁输</h3>
+          <p>封闭车厢里，系统提示音变得频繁。他们彼此都不愿先解释任何一句，只用眼神确认对方是否越界。</p>
+          <div class="meta"><span class="tag">对峙张力</span>
+            <button class="like" type="button" aria-label="点赞这篇场面">♡ 88</button>
+            <button class="fav" type="button" aria-label="收藏这篇场面">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="daily" data-words="厨房 做饭 失误 无声 默契">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="厨房料理台，当透子和系统gin绑定被迫共处的日常片段" loading="lazy"></div>
+        <div class="card-body">
+          <h3>深夜厨房：一次谁也没提的失误</h3>
+          <p>做饭时锅烧糊了，谁都没有说话。系统在角落里安静地计数，像在提醒他们：这段关系的每一分钟都被记录着。</p>
+          <div class="meta"><span class="tag">日常反差</span>
+            <button class="like" type="button" aria-label="点赞这篇场面">♡ 142</button>
+            <button class="fav" type="button" aria-label="收藏这篇场面">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="task" data-words="结局 系统解除 选择 倒数 最后任务">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="黎明前的公路，当透子和系统gin绑定结局段落的远景" loading="lazy"></div>
+        <div class="card-body">
+          <h3>最后一条任务：系统说可以解绑了</h3>
+          <p>倒计时归零，提示音说“解除条件已满足”。两个人站在路口，谁都没有立刻走出那十米的距离。</p>
+          <div class="meta"><span class="tag">系统任务</span>
+            <button class="like" type="button" aria-label="点赞这篇场面">♡ 210</button>
+            <button class="fav" type="button" aria-label="收藏这篇场面">☆</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyMsg" hidden>没有找到匹配的场面，试试更短的关键词。</p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap article-grid">
+    <article>
+      <div class="kicker">Long Read</div>
+      <h2>为什么这个绑定设定值得反复读</h2>
+      <p>“当透子和系统gin绑定”之所以能长期占据讨论区，靠的不是某一个大场面，而是它天然具备一套可持续的叙事推力。系统每给出一条规则，人物就要重新决定一次自己的边界；而边界被一次次压缩之后，角色的选择才显得珍贵。</p>
+
+      <h3>一、系统不是外挂，而是压力工具</h3>
+      <p>很多同人设定里的系统负责提供便利，这里的系统恰恰相反：它不提供力量，只提供约束。约束越具体，人物的反应就越真实。有人会读规则，有人会试规则的极限，有人会假装看不见规则。三条不同的态度放在同一张桌上，故事就有了层次。</p>
+      <p>更重要的是，系统从不解释任务的目的。它只给出倒计时与惩罚，让两个习惯于掌控信息的人同时失去信息优势。这种对称的“失权”，是这类故事最耐读的底色。</p>
+
+      <h3>二、降谷零的处理方式：先画地图，再动手</h3>
+      <p>面对绑定，他的第一反应不是对抗，而是整理。他会把系统提示词逐字抄下来，标注出现频率、触发条件与反常之处，试图从词句里推导出一套尚未写明的规则。这套冷静的做法，与他在日常里那副温和的经营者形象形成明显对照。</p>
+
+      <h3>三、琴酒的处理方式：先动手，再看结果</h3>
+      <p>他不写笔记，不推测动机，直接用行动测试边界。系统说不能互相伤害，他就试着推一把；系统说不能超出距离，他就把车开远一点。测试的结果往往写在他沉默的脸上：又一条底线被证实存在。</p>
+
+      <blockquote>“规则不是用来遵守的，是先要弄清它到底能拦得住什么。”——这是许多读者为这个设定写下的注脚。</blockquote>
+
+      <h3>四、第三方的存在让关系变得立体</h3>
+      <p>绑定本身只是框架，真正把故事推下去的，是周围人的反应。有人察觉两人出现得过于规律，有人注意到他们在同一场合从不分开，也有人开始怀疑系统本身的来历。视角一多，故事便从双人对话变成了群像谜题。</p>
+
+      <h3>五、结局的两种走向</h3>
+      <p>最常见的两种收束方式：一是系统解除，两人按各自立场继续走，只是那句“距离十米”的惯性留了下来；二是系统解除失败，或被证明本就无法解除，于是他们只能长期共处，并在共处中重新定义彼此。无论哪一种，读者真正想看的都不是系统，而是两个人在规则失效之后的一秒。</p>
+
+      <h3>六、创作上的几个实用提醒</h3>
+      <p>其一，规则写得越简洁越好，三条以内足够；其二，每章至少让规则被触发一次，让读者始终记得系统的存在；其三，避免让系统成为主角，它应该是背景里的低音；其四，把日常细节写透，厨房、咖啡、车内、雨天，这些场景比冲突本身更容易留下记忆。</p>
+    </article>
+
+    <aside class="aside-box" aria-label="栏目导航">
+      <h3>阅读指引</h3>
+      <ul>
+        <li>想快速了解设定，可先读“设定缘起”三张卡片。</li>
+        <li>偏好情绪张力，直接跳到“雨夜天台”与“末班列车”。</li>
+        <li>喜欢日常向，请从咖啡吧台与深夜厨房开始。</li>
+        <li>关注结局走向，推荐最后一节“最后一条任务”。</li>
+        <li>标签筛选支持“对峙张力”“日常反差”“系统任务”三类。</li>
+      </ul>
+      <p style="font-size:.85rem;color:#33465a;margin-top:1rem">本页内容以创作设定为主题，持续整理讨论区的高频观点。</p>
+    </aside>
+  </div>
+</section>
+
+<section id="works" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Collection</div>
+      <h2>同人选集：四篇不同走向的短篇</h2>
+      <p>同一套绑定规则，可以长出完全不同的故事。以下四篇代表了四种常见写法，覆盖悬疑、日常、群像与悬念收尾。</p>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=600&q=70" alt="群山间的云雾，对应当透子和系统gin绑定悬疑向短篇氛围" loading="lazy"></div>
+        <div class="card-body">
+          <h3>《十米》</h3>
+          <p>距离限制让两人被迫同行，三次任务、三次临界，最后谁也没退那半步。</p>
+          <div class="meta"><span class="tag">悬疑</span><span class="tag t2">双视角</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="海岸与晴空，对应当透子和系统gin绑定日常向短篇氛围" loading="lazy"></div>
+        <div class="card-body">
+          <h3>《请勿离店》</h3>
+          <p>整篇只发生在一间咖啡店，从早开到打烊，系统提示一共响了四次。</p>
+          <div class="meta"><span class="tag">日常</span><span class="tag t2">室内</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=600&q=70" alt="人群中回望的人，对应当透子和系统gin绑定群像向短篇" loading="lazy"></div>
+        <div class="card-body">
+          <h3>《第三方记录》</h3>
+          <p>以旁观者笔记的形式记录两人的行动轨迹，读完才发现真正被记录的是自己。</p>
+          <div class="meta"><span class="tag">群像</span><span class="tag t2">笔记体</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="舞台灯光与观众，对应当透子和系统gin绑定悬念收尾短篇" loading="lazy"></div>
+        <div class="card-body">
+          <h3>《解除条件未知》</h3>
+          <p>系统只说“条件已满足”，却没说是什么条件。最后一章留了一个没人愿意回答的问题。</p>
+          <div class="meta"><span class="tag">悬念</span><span class="tag t2">结尾</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Topics</div>
+      <h2>话题标签与讨论焦点</h2>
+      <p>讨论区里最常出现的几类话题，几乎都围绕“规则如何改变了人物决策”展开。以下标签可直接对应到不同篇幅的讨论。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="card-body">
+          <h3>#规则设计</h3>
+          <p>讨论最多的一类话题。读者会逐条对照不同作品里的系统条款，比较哪一种限制更能让人物做出意想不到的选择。最常见的结论是：三条规则优于五条，模糊的惩罚优于具体的惩罚。</p>
+          <div class="meta"><span class="tag">讨论</span><span class="tag t2">设定</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>#距离感与沉默</h3>
+          <p>两个都不擅长解释的人被绑在一起，于是沉默成了最重要的对白。读者会在意谁先转身、谁先让出半步、谁在对话里删掉了哪一句。</p>
+          <div class="meta"><span class="tag">人物</span><span class="tag t2">关系</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>#任务倒计时</h3>
+          <p>倒计时是最省力也最有效的紧张来源。当期限明确，所有犹豫都变得昂贵。不少作品会用“剩余小时数”作为分章标题，效果相当稳定。</p>
+          <div class="meta"><span class="tag">结构</span><span class="tag t2">节奏</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>#结局留白</h3>
+          <p>关于结局的争论从未停止：解除绑定是否意味着关系结束？如果解除了却依然保持距离，那算自由还是习惯？这类问题构成了讨论区的常驻话题。</p>
+          <div class="meta"><span class="tag">结局</span><span class="tag t2">观点</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于这个设定的常见问题</h2>
+      <p>以下问题来自讨论区的高频提问，答案以本页整理的观点为准，欢迎对照不同作品自行判断。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>“当透子和系统gin绑定”具体指什么？</summary>
+        <p class="ans">它指的是一类同人创作设定：降谷零与琴酒被一套系统强制绑定，需要共同完成任务、遵守限制条款，并在绑定过程中不断试探彼此底线。系统通常只负责发布规则与倒计时，不解释原因。</p>
+      </details>
+      <details>
+        <summary>系统规则一般有哪些常见写法？</summary>
+        <p class="ans">最常见的三条是：不得互相造成实质伤害；双方距离不得超过设定范围；任务失败由两人共同承担后果。也有作品会加入“每日必须有一次对话”“共享同一处住所”等更具生活压力的条款。</p>
+      </details>
+      <details>
+        <summary>为什么这类设定强调日常场景？</summary>
+        <p class="ans">因为规则越机械化，日常细节就越能显出人物的别扭与克制。一杯咖啡、一顿没做成的晚饭、一次谁也没提的失误，都比直接冲突更能让人记住关系的变化。</p>
+      </details>
+      <details>
+        <summary>结局一定要解绑吗？</summary>
+        <p class="ans">不一定。解绑是常见选择，但也可以是解绑失败、条件不明、或解绑后依然保持距离。三种收尾各自对应不同的主题：自由、束缚与习惯。</p>
+      </details>
+      <details>
+        <summary>没有看过原作能读懂这些故事吗？</summary>
+        <p class="ans">可以。多数作品会把人物关系在开篇交代清楚，读者只需要知道两人的立场与行事风格，就能跟上剧情。本页的名场面复盘也尽量在摘要中补充了必要背景。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="talk">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Discussion</div>
+      <h2>读者讨论</h2>
+      <p>讨论区的几条高频发言，能看到不同读者对这个绑定设定的关注点。点击“展开”可查看完整评论。</p>
+    </div>
+    <div class="comments">
+      <article class="comment">
+        <header><span class="avatar">深</span>深海观测站</header>
+        <p>我最喜欢的还是咖啡店那一段。系统提示弹了三次，他一次都没抬头。</p>
+        <div class="cbtns">
+          <button class="mini" type="button" data-toggle="more1">展开</button>
+          <button class="mini like" type="button">♡ 24</button>
+          <button class="mini fav" type="button">☆ 收藏</button>
+        </div>
+        <p class="more" id="more1" hidden>补充：后面那句“十米就够了”其实是全篇最短、也最耐读的对白。他把限制当成了一种掩护，而不是束缚。</p>
+      </article>
+      <article class="comment">
+        <header><span class="avatar">雨</span>雨里有鱼</header>
+        <p>我现在只看结局留白，不写清楚反而让我想很久。</p>
+        <div class="cbtns">
+          <button class="mini" type="button" data-toggle="more2">展开</button>
+          <button class="mini like" type="button">♡ 41</button>
+          <button class="mini fav" type="button">☆ 收藏</button>
+        </div>
+        <p class="more" id="more2" hidden>补充：倒计时归零那一段我读了三遍。谁都没走，但也没有人留下。</p>
+      </article>
+      <article class="comment">
+        <header><span class="avatar">夜</span>夜班列车</header>
+        <p>任务线写得够狠，日常线才站得住。只写对抗其实腻得快。</p>
+        <div class="cbtns">
+          <button class="mini" type="button" data-toggle="more3">展开</button>
+          <button class="mini like" type="button">♡ 17</button>
+          <button class="mini fav" type="button">☆ 收藏</button>
+        </div>
+        <p class="more" id="more3" hidden>补充：同意。规则是骨架，日常是血肉，两者缺一个都撑不到结尾。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>当透子和系统gin绑定</h3>
+        <p>一个专门整理“当透子和系统gin绑定”相关设定、名场面与同人创作的专题站点。页面内容聚焦系统规则、人物反应与结局讨论，持续更新。</p>
+        <p>夜间阅读建议调低屏幕亮度，长文段落可配合系统提示音想象节奏。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">设定缘起</a></li>
+          <li><a href="#scene">名场面复盘</a></li>
+          <li><a href="#story">剧情长文</a></li>
+          <li><a href="#works">同人选集</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分享与反馈</h3>
+        <ul>
+          <li><button class="mini" id="copyLink" type="button" style="color:#c9e4e6;border-color:rgba(255,255,255,.3)">复制本页链接</button></li>
+          <li><button class="mini" id="shareBtn" type="button" style="color:#c9e4e6;border-color:rgba(255,255,255,.3)">分享给同好</button></li>
+          <li>更新时间：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 当透子和系统gin绑定 · 内容为创作讨论整理</span>
+      <span>关键词：当透子和系统gin绑定_透子系统gin绑定_同人角色联动</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"当透子和系统gin绑定",
+  "alternateName":"透子与系统gin绑定设定专题",
+  "description":"整理当透子和系统gin绑定相关的设定缘起、名场面复盘、剧情长文与同人选集。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"当透子和系统gin绑定专题站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .card'));
+  var emptyMsg=document.getElementById('emptyMsg');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(document.getElementById('searchInput').value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var words=(card.dataset.words+' '+card.textContent).toLowerCase();
+      var qOk=q===''||words.indexOf(q)!==-1;
+      var show=catOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyMsg.hidden=shown!==0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(!document.getElementById('emptyMsg').hidden){toast('没有匹配结果，换个关键词试试');}
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();document.getElementById('searchBtn').click();}
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like');
+    if(btn){
+      var on=btn.classList.toggle('on');
+      var text=btn.textContent.trim();
+      var num=parseInt(text.replace(/[^0-9]/g,''),10)||0;
+      if(!btn.dataset.base){btn.dataset.base=String(num);}
+      num=parseInt(btn.dataset.base,10)+(on?1:0);
+      btn.textContent=(on?'♥ ':'♡ ')+num;
+      btn.setAttribute('aria-label',on?'已点赞，取消点赞':'点赞');
+      toast(on?'已点赞':['已取消点赞','已取消收藏'][on?0:0]);
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var onFav=fav.classList.toggle('on');
+      if(fav.textContent.indexOf('收藏')!==-1){
+        fav.textContent=onFav?'★ 已收藏':'☆ 收藏';
+      }else{
+        fav.textContent=onFav?'★':'☆';
+      }
+      fav.setAttribute('aria-label',onFav?'已收藏，取消收藏':'收藏');
+      toast(onFav?'已加入收藏':'已取消收藏');
+    }
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('[data-toggle]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var target=document.getElementById(b.dataset.toggle);
+      if(!target)return;
+      var hidden=target.hidden;
+      target.hidden=!hidden;
+      b.textContent=hidden?'收起':'展开';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制到剪贴板');}
+      catch(err){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('分享链接已准备好，也可复制页面地址');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
